@@ -28,6 +28,7 @@ h1 {
     margin: 0;
     padding: 0;
     max-width: 250px;
+    width: 100%;
 
     a {
         display: inline-block;
@@ -108,13 +109,14 @@ nav {
 
 main {
     #product-list {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-evenly;
-    padding-left: 1rem;
-    padding-right: 1rem;
-    gap: 1rem;
-}
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        padding-left: 1rem;
+        padding-right: 1rem;
+        gap: 1rem;
+    }
+
     h2 {
         width: 100%;
         text-align: center;
@@ -160,7 +162,6 @@ main {
 }
 
 /* HANDLEVOGN */
-
 #cart {
     width: 550px;
     background: var(--black);
@@ -181,4 +182,3 @@ main {
         color: var(--white);
     }
 }
-
